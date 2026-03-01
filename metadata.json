@@ -1,0 +1,7 @@
+{
+  "name": "FaceSwap Shield",
+  "description": "Enterprise-grade AI deepfake detection platform protecting digital identity with real-time analysis and cinematic security dashboard.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
